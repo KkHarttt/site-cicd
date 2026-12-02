@@ -136,3 +136,6 @@ footer b{color:var(--gold-2);font-family:var(--serif);font-size:1.2rem}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* Метка для проверки автодеплоя (Упражнение 4) */
+.ci-badge{display:block;margin-top:22px;font-family:var(--sans);font-size:clamp(1.3rem,3.5vw,2rem);font-weight:800;color:#fff;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:4px;text-underline-offset:8px}
