@@ -1,11 +1,154 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <title>Мой сайт</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Золотой Лотос — ресторан китайской кухни</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Привет, GitHub Actions!</h1>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top"><img class="brand-mark" src="images/golden_lotus.jpg" alt="">Золотой Лотос</a>
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" id="burger">☰</button>
+    <nav id="nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#menu">Меню</a></li>
+        <li><a href="#promo">Акции</a></li>
+        <li><a href="#loyalty">Бонусы</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Вкус Китая, который хочется повторить</h1>
+        <p>Настоящая кухня Поднебесной: огонь вока, свежие продукты и рецепты, которые передаются из поколения в поколение.</p>
+        <div class="cta">
+          <a class="btn" href="#contacts">Забронировать стол</a>
+          <a class="btn ghost" href="#menu">Смотреть меню</a>
+        </div>
+      </div>
+      <div class="seal" aria-hidden="true"><img class="seal-mark" src="images/golden_lotus.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div>
+        <h2>История «Золотого Лотоса»</h2>
+        <p style="margin-top:22px">Всё началось в 2009 году с маленькой кухни и семейной книги рецептов шеф-повара Ли Вэя, привезённой из Чэнду. Он хотел готовить так, как готовила его бабушка: без полуфабрикатов и компромиссов.</p>
+        <p>Лотос в Китае — символ чистоты и удачи, а золото — благополучия. Так появилось название, под которым сегодня гостей встречает наша команда.</p>
+        <p>Мы закупаем овощи у местных фермеров, а специи и чаи привозим из провинций Сычуань и Юньнань. Каждый гость для нас — часть большой семьи.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><strong>с 2009 года</strong>готовим для гостей и друзей</div>
+        <div class="fact"><strong>60+ блюд</strong>сычуаньской, кантонской и пекинской кухни</div>
+        <div class="fact"><strong>4 шеф-повара</strong>родом из разных регионов Китая</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <div class="head">
+        <h2>Фирменные блюда</h2>
+        <p class="lead">Шесть позиций, с которых мы советуем начать знакомство с нашей кухней.</p>
+      </div>
+      <div class="grid">
+        <article class="dish"><img class="dish-image" src="images/peking_duck.jpg" alt="Утка по-пекински с хрустящей корочкой"><h3>Утка по-пекински</h3><p>Хрустящая корочка, тонкие блинчики, соус хойсин и свежий огурец.</p><span class="price">2 400 ₽</span></article>
+        <article class="dish"><img class="dish-image" src="images/dimsams_w_shrimps.jpg" alt="Димсамы с креветками"><h3>Димсамы с креветками</h3><p>Паровые корзинки с прозрачным тестом и сочной начинкой.</p><span class="price">690 ₽</span></article>
+        <article class="dish"><img class="dish-image" src="images/kung_pao_chicken.jpg" alt="Курица Кунг Пао с арахисом и чили"><h3>Курица Кунг Пао</h3><p>Обжаренная в воке курица с арахисом, чили и сычуаньским перцем.</p><span class="price">620 ₽</span></article>
+        <article class="dish"><img class="dish-image" src="images/mapo_tofu.jpg" alt="Тофу мапо в пряном соусе"><h3>Мапо тофу</h3><p>Нежный тофу в пряном соусе с фаршем. Для любителей остренького.</p><span class="price">540 ₽</span></article>
+        <article class="dish"><img class="dish-image" src="images/manual_noodles.jpg" alt="Домашняя лапша с томлёной говядиной"><h3>Лапша ручной вытяжки</h3><p>Свежая лапша в наваристом бульоне с томлёной говядиной.</p><span class="price">580 ₽</span></article>
+        <article class="dish"><img class="dish-image" src="images/pork_s:s_sauce.jpg" alt="Свинина в кисло-сладком соусе"><h3>Свинина в кисло-сладком соусе</h3><p>Золотистые кусочки в яркой глазури из ананаса и рисового уксуса.</p><span class="price">640 ₽</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="promos" id="promo">
+    <div class="wrap">
+      <div class="head">
+        <h2>Акции</h2>
+        <p class="lead">Выгодные предложения для будней, компаний и тех, кто любит заказывать домой.</p>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+        <article class="promo"><div class="big">−20%</div><h3>Обед по будням</h3><p>Скидка на комплексные обеды с 12:00 до 16:00: суп, горячее и чай.</p><small>Действует с понедельника по пятницу</small></article>
+        <article class="promo"><div class="big">2+1</div><h3>Димсамы в подарок</h3><p>Закажите две корзинки димсамов — третью принесём бесплатно.</p><small>Каждый четверг и пятницу</small></article>
+        <article class="promo"><div class="big">−15%</div><h3>День рождения</h3><p>Скидка именинникам и десерт от шефа. Нужен паспорт, действует 3 дня до и после даты.</p><small>Бронь стола за 1 день</small></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="loyalty">
+    <div class="wrap">
+      <div class="head">
+        <h2>Бонусная программа</h2>
+        <p class="lead">Чем чаще вы с нами, тем больше возвращаем баллами. Карта оформляется бесплатно при первом визите.</p>
+      </div>
+      <div class="tiers">
+        <article class="tier" style="--c:#2E8B6E"><img class="tier-image" src="images/jade.jpg" alt="Фактура нефритового камня"><h3>Нефрит</h3><span class="pct">3%</span><p>Стартовый уровень. Баллы начисляются с первого заказа.</p></article>
+        <article class="tier" style="--c:#C79A33"><img class="tier-image" src="images/gold.jpg" alt="Золотая фактура"><h3>Золото</h3><span class="pct">5%</span><p>Открывается после 15 000 ₽ общих трат. Плюс чай в подарок к каждому визиту.</p></article>
+        <article class="tier" style="--c:#8E2A1E"><img class="tier-image" src="images/dragon.jpg" alt="Изображение китайского дракона"><h3>Дракон</h3><span class="pct">8%</span><p>Открывается после 50 000 ₽. Приоритетная бронь и дегустационный сет раз в год.</p></article>
+      </div>
+      <div class="rules">
+        <h3>Правила программы</h3>
+        <ul>
+          <li>1 балл равен 1 ₽. Баллами можно оплатить до 50% чека.</li>
+          <li>Баллы начисляются на сумму чека после скидок и действуют 12 месяцев.</li>
+          <li>Бонусы действуют в зале и при заказе на самовывоз, акции не суммируются.</li>
+          <li>В день рождения начисляем 500 приветственных баллов.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacts" id="contacts">
+    <div class="wrap">
+      <div class="card">
+        <h3>Часы работы</h3>
+        <dl>
+          <dt>Пн–Чт</dt><dd>12:00 – 23:00</dd>
+          <dt>Пт–Сб</dt><dd>12:00 – 01:00</dd>
+          <dt>Вс</dt><dd>12:00 – 22:00</dd>
+        </dl>
+      </div>
+      <div class="card">
+        <h3>Как нас найти</h3>
+        <p>Москва, ул. Тверская, 18, строение 2</p>
+        <p>5 минут пешком от метро «Пушкинская»</p>
+        <p>Телефон: <a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+        <p>Почта: <a href="mailto:hello@zolotoylotos.example">hello@zolotoylotos.example</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <b>Золотой Лотос</b><br>© 2026 Все права защищены
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('burger'),n=document.getElementById('nav');
+  b.addEventListener('click',function(){
+    var o=n.classList.toggle('open');
+    b.setAttribute('aria-expanded',o);
+    b.textContent=o?'✕':'☰';
+  });
+  n.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded',false);b.textContent='☰';}
+  });
+})();
+</script>
 </body>
 </html>
